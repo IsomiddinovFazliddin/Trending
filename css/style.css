@@ -1,0 +1,132 @@
+@import url("https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+h2 {
+  text-align: center;
+  margin-top: 40px;
+  font-weight: 700;
+  font-size: 36px;
+  color: #555555;
+}
+.row {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding-top: 20px;
+  padding-bottom: 40px;
+}
+.row h3 {
+  font-weight: 500;
+  font-size: 24px;
+  color: #c2c2c2;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+.row h3:hover {
+  color: #7ac751;
+}
+.cards {
+  width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.cards .box {
+  position: relative;
+  width: 24%;
+  position: relative;
+  overflow: hidden;
+}
+.cards .box img {
+  width: 100%;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.cards .box h4 {
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: 0.8%;
+  color: #757575b5;
+  text-transform: uppercase;
+}
+.cards .box h3 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  letter-spacing: 0.5%;
+  color: #555555;
+  margin-top: 10px;
+}
+.cards .box .row {
+  display: flex;
+  justify-content: center;
+  justify-content: space-between;
+}
+.cards .box .row .price {
+  display: flex;
+  gap: 10px;
+  font-weight: 500;
+  font-size: 18px;
+  color: #7ac751;
+}
+.cards .box .row .price span:nth-child(2) {
+  color: #cccccc;
+}
+.cards .box .row .stars {
+  font-size: 10px;
+  color: #7ac751;
+}
+.cards .box .row .stars i:nth-last-child(1) {
+  color: #cccccc;
+}
+.cards .box .links {
+  display: grid;
+  gap: 10px;
+  z-index: 9;
+  position: absolute;
+  bottom: 200px;
+  right: -100%;
+  transition: all 0.3s ease-in-out;
+}
+.cards .box:hover .links {
+  right: 10px;
+  transition: all 0s ease-in-out;
+}
+.cards .links .icon {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.cards .box .links .icon i {
+  color: #757575;
+  font-size: 16px;
+  transition: all 0.25s ease-in-out;
+}
+.cards .links .icon:hover i {
+  color: #00b7f1;
+}
+.cards .new {
+  width: 60px;
+  display: flex;
+  justify-content: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: #00b7f1;
+  color: #ffffff;
+  border-bottom-right-radius: 10px;
+}
